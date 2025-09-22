@@ -45,7 +45,10 @@ Je veux maîtriser :
 - 🐙 GitHub : [kizYTB](https://github.com/kizYTB)  
 - 📺 YouTube : [Ma chaîne](https://www.youtube.com/channel/UCmxaUFxH4rxZtaH2iQCw65w)  
 - 🎮 Twitch : [kiz___off](https://twitch.tv/kiz___off)  
-- ☁️ Hébergeur / Projet : [jtheberg.cloud](https://jtheberg.cloud) ![Hosted by Jtheberg](https://img.shields.io/badge/Hosted_by-Jtheberg-0A0A0A?logo=cloudflare&logoColor=white)
+<a href="https://jtheberg.cloud" target="_blank" style="text-decoration: none;">
+  <img src="https://img.shields.io/badge/Hosted_by-Jtheberg-0A0A0A?logo=cloudflare&logoColor=white" alt="Hosted by Jtheberg" style="border: none; cursor: pointer;">
+</a>
+
 
 ---
 
