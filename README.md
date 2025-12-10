@@ -54,7 +54,7 @@ Je veux maîtriser :
 
 ## 📊 Stats GitHub
 
-[Mes stats GitHub](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kizYTB&theme=radical)
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kizYTB&theme=radical)
 
 ---
 
