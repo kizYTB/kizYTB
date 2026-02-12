@@ -15,7 +15,6 @@ J’aime apprendre, expérimenter et comprendre comment tout fonctionne derrièr
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)  
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)  
 ![Lua](https://img.shields.io/badge/Lua-000080?logo=lua&logoColor=white)  
-![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)  
 
 ---
 
